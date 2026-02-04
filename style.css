@@ -5,6 +5,13 @@
   color: #333333;
 }
 
+:root {
+  --color-purple: #591B98;
+  --color-pink: #E5245E;
+  --color-orange: #E95E10;
+  --color-blue: #0C51A7;
+}
+
 h1 {
   font-size: 36px;
 }
@@ -16,6 +23,8 @@ h2 {
 
 h3 {
   font-size: 28px;
+  padding-left: 8px;
+  margin-bottom: 4px;
 }
 
 h1, h2 {
@@ -24,7 +33,7 @@ h1, h2 {
 #container {
   width: 1120px;
   height: 3054px;
-  margin: 88px auto 137px;
+  margin: 88px auto 48px;
 }
 
 .content_primary {
@@ -76,5 +85,45 @@ p + h1 {
 }
 
 br + p {
+  font-weight: bold;
+}
+
+.segmento1, .segmento2, .segmento3, .segmento4 {
+  font-weight: bold;
+}
+
+.segmento1 {
+  color: var(--color-blue);
+}
+
+.segmento2 {
+  color: var(--color-purple);
+}
+
+.segmento3 {
+  color: var(--color-pink);
+}
+
+.segmento4 {
+  color: var(--color-orange);
+}
+
+hr {
+  margin: 40px 0;
+}
+
+hr + p {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding-bottom: 48px;
+  font-size: 14px;
+}
+
+span {
+  font-family: "Orbitron", sans-serif;
+  font-size: 14px;
   font-weight: bold;
 }
